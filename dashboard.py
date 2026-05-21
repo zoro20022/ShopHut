@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+server = app.server
 """
 Should-Cost & Vendor Analysis Dashboard
 ========================================
