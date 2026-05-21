@@ -8830,4 +8830,5 @@ print(f"{_CYAN}{'─' * 70}{_RST}")
 print(f"\n  {_GREEN}↻{_RST}  Opening browser…\n")
 
 _open_browser_after_delay(URL)
-app.run(debug=False, port=PORT)
+if __name__ == '__main__':
+app.run(host='0.0.0.0', port=int(os.environ.get('PORT', 8050)), debug=False)
